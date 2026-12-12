@@ -12,7 +12,7 @@ import java.util.Base64;
 
 public class ClienteBiblioteca {
 
-    public static final String URL_BASE = "biblioteca-produccion-kds9077.up.railway.app";
+    public static final String URL_BASE = "https://biblioteca-produccion-kds9077.up.railway.app";
     private final HttpClient clienteHttp = HttpClient.newHttpClient();
 
     public String consultar(String ruta) throws IOException, InterruptedException {
